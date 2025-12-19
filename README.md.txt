@@ -1,1 +1,0 @@
-A temporary wrapper site for the Babard Games online store.
